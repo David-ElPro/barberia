@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Barbería Delgado - Premium</title>
+  <!-- Fuentes de Google -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <!-- Iconos FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Archivo CSS externo -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app-container">
+
+  <!-- HERO -->
+  <header class="hero">
+    <h1>BARBERÍA DELGADO</h1>
+    <p class="gold-text">EST. 1993</p>
+    <button class="btn-gold" onclick="openModal('Cita General')">AGENDAR CITA</button>
+  </header>
+
+  <!-- CATÁLOGO DE SERVICIOS -->
+  <h2 class="section-title">NUESTROS CORTES</h2>
+  <div class="catalog-grid" id="catalog-container">
+    <!-- Las tarjetas se inyectan por JS aquí -->
+  </div>
+
+  <!-- MISIÓN Y VISIÓN -->
+  <section class="about-section glass">
+    <h3 class="gold-text"><i class="fas fa-cut"></i> Nuestra Filosofía</h3>
+    <p><strong>Misión:</strong> Brindar una experiencia de cuidado personal premium, fusionando las técnicas clásicas de la vieja escuela con las tendencias más vanguardistas, en un ambiente diseñado para el confort del caballero moderno.</p>
+    <p><strong>Visión:</strong> Consolidarnos como el santuario masculino líder en la ciudad, donde cada corte no solo mejora la imagen, sino que forja la identidad y confianza de quienes se sientan en nuestras sillas.</p>
+  </section>
+
+  <!-- SECCIÓN: LISTA DE PRECIOS (Figma Screen 2) -->
+  <section class="ux-section">
+    <div class="section-header-left">
+      <h2 class="gold-text">SERVICIOS</h2>
+      <p class="sub-text">Lista de Precios y Tiempos</p>
+    </div>
+
+    <div class="search-box glass">
+      <i class="fas fa-search" style="color: #888;"></i>
+      <input type="text" placeholder="Buscar servicio..." class="search-input">
+      <button class="add-btn"><i class="fas fa-plus"></i></button>
+    </div>
+
+    <div class="services-list-ux">
+      <!-- Servicio 1 -->
+      <div class="service-item glass">
+        <div class="service-info-ux">
+          <h4>CORTE DE CABELLO DELGADO</h4>
+          <p class="gold-text">$25.00 <span class="time-text">• 30 min</span></p>
+        </div>
+        <label class="switch">
+          <input type="checkbox" checked>
+          <span class="slider round"></span>
+        </label>
+      </div>
+
+      <!-- Servicio 2 -->
+      <div class="service-item glass">
+        <div class="service-info-ux">
+          <h4>CORTE + BARBA DE AUTOR</h4>
+          <p class="gold-text">$40.00 <span class="time-text">• 50 min</span></p>
+        </div>
+        <label class="switch">
+          <input type="checkbox" checked>
+          <span class="slider round"></span>
+        </label>
+      </div>
+
+      <!-- Servicio 3 -->
+      <div class="service-item glass">
+        <div class="service-info-ux">
+          <h4>AFEITADO TRADICIONAL NAVAJA</h4>
+          <p class="gold-text">$20.00 <span class="time-text">• 25 min</span></p>
+        </div>
+        <label class="switch">
+          <input type="checkbox">
+          <span class="slider round"></span>
+        </label>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN: RESEÑAS (Figma Screen 1) -->
+  <section class="ux-section">
+    <div class="section-header-left">
+      <h2 class="gold-text">RESEÑAS</h2>
+      <p class="sub-text">Opiniones de Nuestra Comunidad</p>
+    </div>
+
+    <div class="review-summary glass">
+      <div class="rating-score">
+        <span class="score-number gold-text">4.9</span>
+        <span class="score-stars" style="font-size:0.7rem; color:#888;">de 5 estrellas</span>
+      </div>
+      <div class="rating-desc">
+        <h4 style="font-size: 0.9rem; margin-bottom:3px;">Excelente satisfacción</h4>
+        <p style="font-size: 0.7rem; color:#888;">Basado en más de 240 reseñas reales de clientes frecuentes.</p>
+      </div>
+    </div>
+
+    <div class="reviews-list">
+      <!-- Reseña 1 -->
+      <div class="review-card glass">
+        <div class="review-top">
+          <div>
+            <h4 style="font-size: 0.8rem; letter-spacing: 1px;">ANDRÉS MORALES</h4>
+            <p class="sub-text" style="font-size: 0.65rem;">Hace 2 días</p>
+          </div>
+          <div class="gold-text" style="font-size: 0.9rem;">★★★★★</div>
+        </div>
+        <p class="review-text" style="font-size: 0.75rem; color: #ccc; margin-top: 10px; line-height: 1.4;">Excelente servicio. El detalle en el fade clásico es impecable. La atención al cliente y el café de cortesía hacen la diferencia.</p>
+      </div>
+
+      <!-- Reseña 2 -->
+      <div class="review-card glass">
+        <div class="review-top">
+          <div>
+            <h4 style="font-size: 0.8rem; letter-spacing: 1px;">RICARDO PÉREZ</h4>
+            <p class="sub-text" style="font-size: 0.65rem;">Hace 5 días</p>
+          </div>
+          <div class="gold-text" style="font-size: 0.9rem;">★★★★★</div>
+        </div>
+        <p class="review-text" style="font-size: 0.75rem; color: #ccc; margin-top: 10px; line-height: 1.4;">El mejor afeitado tradicional que he tenido. Navaja libre, toalla caliente de primera. ¡Muy recomendado!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN: UBICACIÓN E INFO (Figma Screen 3) -->
+  <section class="ux-section info-section">
+    <div class="info-banner" style="background-image: url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?q=80&w=600&auto=format&fit=crop');">
+      <!-- Capa oscura para que resalte el texto -->
+      <div style="background: rgba(0,0,0,0.6); width: 100%; height: 100%;"></div>
+    </div>
+
+    <div class="info-card glass" style="margin-top: -40px; position: relative; z-index: 10;">
+      <div class="brand-row">
+        <div class="logo-circle"><i class="fas fa-cut gold-text"></i></div>
+        <div>
+          <h3 class="gold-text" style="font-size:1.1rem; font-family: 'Cinzel', serif;">BARBERÍA DELGADO</h3>
+          <p class="sub-text" style="font-size:0.7rem; color: var(--gold);">Desde 1993 • Tradición & Estilo</p>
+        </div>
+      </div>
+      <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.05); margin: 15px 0;">
+      <div class="contact-rows">
+        <p><i class="fas fa-map-marker-alt gold-text"></i> Calle Delicias #14, Centro</p>
+        <p><i class="fas fa-phone-alt gold-text"></i> +1 (555) 987-6543</p>
+        <p><i class="fab fa-instagram gold-text"></i> @barberiadelgado93</p>
+      </div>
+    </div>
+
+    <div class="hours-card glass" style="margin-top: 15px; padding: 25px;">
+      <h3 class="gold-text" style="font-size:0.9rem; margin-bottom: 20px; letter-spacing: 1px;">HORARIO DE ATENCIÓN</h3>
+      <div class="hour-row"><p>Lunes a Viernes</p><p>9:00 AM - 8:00 PM</p></div>
+      <div class="hour-row"><p>Sábado</p><p>8:00 AM - 6:00 PM</p></div>
+      <div class="hour-row"><p>Domingo</p><p>Cerrado</p></div>
+
+      <button class="btn-gold" style="width: 100%; margin-top:25px; display: flex; justify-content: center; align-items: center; gap: 10px;">
+        <i class="fas fa-map"></i> CÓMO LLEGAR
+      </button>
+    </div>
+  </section>
+
+  <!-- FOOTER SEXY -->
+  <footer>
+    <div class="social-links">
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-tiktok"></i></a>
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-whatsapp"></i></a>
+    </div>
+    <p class="footer-text">© 2026 Barbería Delgado. Todos los derechos reservados.<br>Diseñado para la excelencia.</p>
+  </footer>
+
+  <!-- BOTTOM NAV GLASS -->
+  <nav class="bottom-nav glass">
+    <a href="#" class="nav-item active"><i class="fas fa-home"></i> Inicio</a>
+    <a href="#catalog-container" class="nav-item"><i class="fas fa-cut"></i> Cortes</a>
+    <a href="#" class="nav-item"><i class="fas fa-map-marker-alt"></i> Mapa</a>
+    <a href="#" class="nav-item"><i class="fab fa-whatsapp"></i> Chat</a>
+  </nav>
+
+  <!-- MODAL DE CITAS -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal-content glass">
+      <h2 class="gold-text">CONFIRMAR CITA</h2>
+      <p id="modal-service-name" style="margin: 10px 0; font-size: 0.9rem;"></p>
+
+      <input type="date" id="book-date" required>
+      <input type="time" id="book-time" required>
+
+      <button class="btn-gold" style="width: 100%; padding: 12px; margin-top: 10px;" onclick="sendWhatsApp()">SOLICITAR AHORA</button>
+      <button class="close-modal" onclick="closeModal()">Cancelar</button>
+    </div>
+  </div>
+
+</div>
+
+<!-- Archivo JS externo -->
+<script src="script.js"></script>
+
+</body>
+</html>
